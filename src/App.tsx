@@ -1,7 +1,9 @@
+import Button from "./components/main/Button"
+
 function App() {
   return (
     <>
-      hi this is 
+      <Button/>
     </>
   )
 }
