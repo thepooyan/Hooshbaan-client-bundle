@@ -1,6 +1,6 @@
 const Button = () => {
   return (
-    <button class="bg-red-700">
+    <button class="bg-blue-700 rounded-full  ">
       hi
     </button>
   )
