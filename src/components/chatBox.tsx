@@ -109,8 +109,8 @@ export function ChatBox() {
         "fixed right-5 bottom-23 rtl",
         "origin-bottom-right transition-all duration-300 ease-in-out",
         isMenuOpen()
-          ? "scale-100 opacity-100"
-          : "pointer-events-none scale-95 opacity-0"
+          ? "scale-100 opacity-100 visible"
+          : "pointer-events-none scale-95 opacity-0 invisible"
       )}
     >
       <div class="flex w-[380px] flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl shadow-black">
