@@ -41,7 +41,7 @@ function getBotResponse(message: string): string {
   return "Thanks for reaching out! I'm here to help. Could you tell me more about what you need assistance with?"
 }
 
-export function SupportChat() {
+export function ChatBox() {
   const [messages, setMessages] = createSignal<Message[]>([
     {
       id: "welcome",
