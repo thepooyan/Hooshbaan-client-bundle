@@ -116,7 +116,7 @@ export function SupportChat() {
         {/* Header */}
         <div class="flex items-center justify-between bg-primary px-5 py-4">
           <div class="flex items-center gap-3">
-            <div class="flex h-9 w-9 items-center justify-center rounded-full bg-primary-foreground/20">
+            <div class="flex h-9 w-9 items-center justify-center rounded-full bg-white ">
               <img src="https://hooshbaan.com/logo.webp" alt="لوگو هوشبان"/>
             </div>
             <div>
@@ -232,7 +232,7 @@ export function SupportChat() {
               ref={inputRef}
               value={inputValue()}
               onChange={(e) => setInputValue(e.target.value)}
-              placeholder="Type a message..."
+              placeholder="پیام خود را بنویسید..."
               class="flex-1 rounded-full border-muted bg-muted text-sm text-foreground placeholder:text-muted-foreground focus-visible:ring-primary"
               disabled={isTyping()}
             />
