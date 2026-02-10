@@ -3,3 +3,10 @@
 body {
   margin: 0;
 }
+
+.ltr {
+  direction: ltr;
+}
+.rtl {
+  direction: rtl;
+}

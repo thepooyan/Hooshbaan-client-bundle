@@ -45,7 +45,7 @@ export function SupportChat() {
   const [messages, setMessages] = createSignal<Message[]>([
     {
       id: "welcome",
-      text: "Hi there! How can we help you today?",
+      text: "سلام! چطور میتونم کمکتون کنم؟",
       sender: "bot",
       timestamp: new Date(),
     },
@@ -105,7 +105,7 @@ export function SupportChat() {
   return (
     <div
       class={cn(
-        "fixed right-5 bottom-23",
+        "fixed right-5 bottom-23 rtl",
         "origin-bottom-right transition-all duration-300 ease-in-out",
         isMenuOpen()
           ? "scale-100 opacity-100"
@@ -117,14 +117,14 @@ export function SupportChat() {
         <div class="flex items-center justify-between bg-primary px-5 py-4">
           <div class="flex items-center gap-3">
             <div class="flex h-9 w-9 items-center justify-center rounded-full bg-primary-foreground/20">
-              <Bot class="h-5 w-5 text-primary-foreground" />
+              <img src="https://hooshbaan.com/logo.webp" alt="لوگو هوشبان"/>
             </div>
             <div>
               <h3 class="text-sm font-semibold text-primary-foreground">
-                Support
+                پاسخگوی هوشمند
               </h3>
               <p class="text-xs text-primary-foreground/70">
-                We typically reply in a few minutes
+                هوشبان
               </p>
             </div>
           </div>
