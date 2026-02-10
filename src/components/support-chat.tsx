@@ -112,7 +112,7 @@ export function SupportChat() {
           : "pointer-events-none scale-95 opacity-0"
       )}
     >
-      <div class="flex  w-[380px] flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl shadow-black">
+      <div class="flex w-[380px] flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl shadow-black">
         {/* Header */}
         <div class="flex items-center justify-between bg-primary px-5 py-4">
           <div class="flex items-center gap-3">
