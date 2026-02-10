@@ -5,6 +5,7 @@ import { Input } from "@/components/ui/input"
 import { Avatar, AvatarFallback } from "@/components/ui/avatar"
 import { createEffect, createSignal } from "solid-js"
 import { isMenuOpen } from "@/lib/state"
+import ScrollArea from "./ui/scroll-area"
 
 interface Message {
   id: string
@@ -139,7 +140,7 @@ export function ChatBox() {
         </div>
 
         {/* Messages */}
-        <div class="flex-1 px-4 py-4" ref={scrollRef}>
+        <ScrollArea class="flex-1 px-4 py-4" ref={scrollRef}>
           <div class="flex flex-col gap-4">
             {messages().map((message) => (
               <div
@@ -225,7 +226,7 @@ export function ChatBox() {
               ))}
             </div>
           )}
-        </div>
+        </ScrollArea>
 
         {/* Input */}
         <div class="border-t border-border bg-card p-3">
