@@ -117,7 +117,9 @@ export function SupportChat() {
         <div class="flex items-center justify-between bg-primary px-5 py-4">
           <div class="flex items-center gap-3">
             <div class="flex h-9 w-9 items-center justify-center rounded-full bg-white ">
-              <img src="https://hooshbaan.com/logo.webp" alt="لوگو هوشبان"/>
+              <a href="https://hooshbaan.com" target="_blank">
+                <img src="https://hooshbaan.com/logo.webp" alt="لوگو هوشبان"/>
+              </a>
             </div>
             <div>
               <h3 class="text-sm font-semibold text-primary-foreground">
