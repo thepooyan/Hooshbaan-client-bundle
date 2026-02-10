@@ -4,7 +4,7 @@ import { MessageCircle, X } from "lucide-solid"
 
 const Button = () => {
   return (
-    <button class={cn(`bg-blue-700 rounded-full w-10 h-10 absolute right-7 bottom-7 cursor-pointer flex justify-center items-center`,
+    <button class={cn(`bg-primary rounded-full w-10 h-10 absolute right-7 bottom-7 cursor-pointer flex justify-center items-center`,
       "transition-all duration-300 hover:scale-105 p-2.5",
       isMenuOpen() && "rotate-90"
     )}
@@ -14,13 +14,13 @@ const Button = () => {
       <div class="absolute w-full h-full animate-ping top-0 bg-inherit rounded-full [animation-duration:_2s] -z-1 "></div>
         <MessageCircle
           class={cn(
-            "w-full h-full transition-all duration-300 text-white",
+            "w-full h-full transition-all duration-300 text-primary-foreground",
             isMenuOpen() && "scale-0 opacity-0"
           )}
         />
         <X
           class={cn(
-            "absolute h-6 w-6 transition-all duration-300 text-white",
+            "absolute h-6 w-6 transition-all duration-300 text-primary-foreground",
             !isMenuOpen() && "scale-0 opacity-0"
           )}
         />
