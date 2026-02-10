@@ -15,10 +15,10 @@ interface Message {
 }
 
 const QUICK_REPLIES = [
-  "How do I get started?",
-  "Pricing information",
-  "Contact a human",
-  "Report a bug",
+  "چطور شروع کنم؟",
+  "اطلاعات قیمت",
+  "تماس با یک انسان",
+  "گزارش باگ",
 ]
 
 const BOT_RESPONSES: Record<string, string> = {
