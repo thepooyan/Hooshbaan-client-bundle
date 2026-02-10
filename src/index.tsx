@@ -3,6 +3,7 @@ import { render } from 'solid-js/web'
 import App from './App.tsx'
 import { STATIC } from './config/config.ts';
 import css from "./App.css?inline"
+import "./Host.css"
 
 class SolidFloatingButton extends HTMLElement {
   constructor() {
