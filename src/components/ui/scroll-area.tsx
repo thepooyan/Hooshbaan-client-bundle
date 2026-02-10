@@ -8,7 +8,7 @@ interface p extends ParentProps {
 const ScrollArea = ({children, class: className, ref}:p) => {
   return (
     <div class={
-      cn("min-h-90", className)
+      cn("overflow-auto", className)
     }
       ref={ref}
     >

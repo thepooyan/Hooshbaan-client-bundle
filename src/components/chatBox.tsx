@@ -113,7 +113,7 @@ export function ChatBox() {
           : "pointer-events-none scale-95 opacity-0 invisible"
       )}
     >
-      <div class="flex w-[380px] flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl shadow-black">
+      <div class="flex w-[380px] h-120 flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl shadow-black">
         {/* Header */}
         <div class="flex items-center justify-between bg-primary px-5 py-4">
           <div class="flex items-center gap-3">
@@ -146,7 +146,7 @@ export function ChatBox() {
               <div
                 class={cn(
                   "flex gap-2.5",
-                  message.sender === "user"
+                  message.sender !== "user"
                     ? "flex-row-reverse"
                     : "flex-row"
                 )}
@@ -196,7 +196,7 @@ export function ChatBox() {
             ))}
 
             {isTyping() && (
-              <div class="flex gap-2.5">
+              <div class="flex flex-row-reverse gap-2.5 mr-auto">
                 <Avatar class="h-7 w-7 shrink-0">
                   <AvatarFallback class="bg-muted text-muted-foreground text-xs">
                     <Bot class="h-3.5 w-3.5" />
