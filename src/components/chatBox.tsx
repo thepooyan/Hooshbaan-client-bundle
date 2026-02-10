@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Avatar, AvatarFallback } from "@/components/ui/avatar"
 import { createEffect, createSignal } from "solid-js"
-import { isMenuOpen } from "@/lib/state"
+import { isMenuOpen, setIsMenuOpen } from "@/lib/state"
 import ScrollArea from "./ui/scroll-area"
 
 interface Message {
@@ -134,6 +134,7 @@ export function ChatBox() {
           <button
             class="rounded-full p-1.5 text-primary-foreground/70 transition-colors hover:bg-primary-foreground/10 hover:text-primary-foreground"
             aria-label="Close chat"
+            onclick={() => setIsMenuOpen(false)}
           >
             <X class="h-5 w-5" />
           </button>
