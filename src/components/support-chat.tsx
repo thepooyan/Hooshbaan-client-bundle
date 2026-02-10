@@ -1,4 +1,4 @@
-import { MessageCircle, X, Send, Bot, User } from "lucide-solid"
+import { X, Send, Bot, User } from "lucide-solid"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -105,13 +105,14 @@ export function SupportChat() {
   return (
     <div
       class={cn(
+        "fixed right-5 bottom-23",
         "origin-bottom-right transition-all duration-300 ease-in-out",
         isMenuOpen()
           ? "scale-100 opacity-100"
           : "pointer-events-none scale-95 opacity-0"
       )}
     >
-      <div class="flex  w-[380px] flex-col overflow-hidden rounded-2xl border border-border bg-zinc-300 shadow-2xl shadow-black">
+      <div class="flex  w-[380px] flex-col overflow-hidden rounded-2xl border border-border bg-zinc-200 shadow-2xl shadow-black">
         {/* Header */}
         <div class="flex items-center justify-between bg-primary px-5 py-4">
           <div class="flex items-center gap-3">

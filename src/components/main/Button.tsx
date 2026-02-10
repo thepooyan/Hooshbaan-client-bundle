@@ -4,7 +4,7 @@ import { MessageCircle, X } from "lucide-solid"
 
 const Button = () => {
   return (
-    <button class={cn("bg-blue-700 rounded-full w-10 h-10 absolute right-15 bottom-15 cursor-pointer flex justify-center items-center",
+    <button class={cn(`bg-blue-700 rounded-full w-10 h-10 absolute right-7 bottom-7 cursor-pointer flex justify-center items-center`,
       "transition-all duration-300 hover:scale-105 p-2.5",
       isMenuOpen() && "rotate-90"
     )}
