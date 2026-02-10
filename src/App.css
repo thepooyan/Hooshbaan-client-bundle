@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "@/styles/shadcn.css";
+@config "../tailwind.config.ts";
 
 body {
   margin: 0;
